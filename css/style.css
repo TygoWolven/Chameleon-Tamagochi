@@ -1,0 +1,109 @@
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url("../image/white-wallpaper-6.jpg");
+    height: 100vh;
+    display: flex;
+}
+
+#jungle {
+    width: 1200px;
+    height: 686px;
+    position: relative;
+    overflow: hidden;
+    border-style: double;
+    border-radius: 50px;
+    border-width: 10px;
+    margin-inline: auto;
+    margin-block: auto;
+}
+
+#kameleon {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+#zaag {
+    position: absolute;
+    bottom: 50px;
+    left: 50px;
+}
+
+#steen {
+    position: absolute;
+    bottom: 600px;
+    left: 525px;
+}
+
+#vlieg {
+    position: absolute;
+    bottom: 430px;
+    left: 1040px;
+}
+
+#drinkbeker {
+    position: absolute;
+    bottom: 530px;
+    left: 1050px;
+}
+
+#kleurtekst {
+    position: absolute;
+    font-size: 30px;
+    font-weight: 1000;
+    color: white;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: black;
+    bottom: 606px;
+    left: 38px;
+}
+
+#activiteittekst {
+    position: absolute;
+    font-size: 30px;
+    font-weight: 1000;
+    background-color: white;
+    bottom: 25px;
+    right: 25px;
+    padding: 0.25em;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    border-radius: 100px;
+    border-style: solid;
+    border-width: 3px;
+}
+
+#knoprood {
+    position: absolute;
+    bottom: 490px;
+    left: 15px;
+}
+
+#knopgeel {
+    position: absolute;
+    bottom: 490px;
+    left: 105px;
+}
+
+#knopblauw {
+    position: absolute;
+    bottom: 490px;
+    left: 195px;
+}
+
+.vliegendevlieg {
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+}
+
+.vallendesteen {
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+}
